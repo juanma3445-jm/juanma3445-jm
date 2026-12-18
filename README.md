@@ -44,10 +44,10 @@ Soy **Ingeniero de Sistemas** con enfoque en **Backend, Full Stack y Bases de Da
 Puedes revisar mis repositorios fijados aquí abajo para ver ejemplos de mi código y estructura de proyectos:
 
 * **[vortexAI](https://github.com/15Santiago/vortexAI)** — Página web de catálogo de compras donde los usuarios pueden explorar productos y consultar sus especificaciones. Incorpora machine learning para aprender de los gustos y el comportamiento de cada usuario y ofrecer recomendaciones personalizadas. Incluye un CRUD y un sistema organizado con accesos segun su rol. Proyecto en equipo donde fui responsable de la mayor parte del backend, el diseño de la base de datos y la creación de APIs, y colaboré en el frontend.
-  🧰 Tecnologías: [FastAPI, Python, MySQL, React, Git, GitHub]
+🧰 Tecnologías: [FastAPI, Python, MySQL, React, Git, GitHub]
 
 * **[test-vocacional](https://github.com/Agustin1231/test-vocacional)** — Aplicación web que ayuda a estudiantes a elegir una carrera afín a sus intereses. El usuario responde preguntas de forma progresiva y al final obtiene un resultado con porcentajes de afinidad y una recomendación final. Proyecto en equipo donde desarrollé parte de el backend, la base de datos y las APIs.
-  🧰 Tecnologías: [, MySQL, Git, GitHub]
+🧰 Tecnologías: [, MySQL, Git, GitHub]
 
 
 
