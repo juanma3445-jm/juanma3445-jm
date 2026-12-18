@@ -6,14 +6,14 @@ Soy **Ingeniero de Sistemas** con enfoque en **Backend, Full Stack y Bases de Da
 
 ### 🛠️ Lenguajes y Herramientas
 
-![Java](https://shields.io)
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![MySQL](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -28,14 +28,14 @@ Soy **Ingeniero de Sistemas** con enfoque en **Backend, Full Stack y Bases de Da
 
 Puedes revisar mis repositorios fijados aquí abajo para ver ejemplos de mi código y estructura de proyectos:
 
-* **[Nombre del Proyecto 1]** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
-* **[Nombre del Proyecto 2]** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
-* **[Nombre del Proyecto 3]** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
+* **[Nombre del Proyecto 1](https://github.com/TU-USUARIO/proyecto-1)** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
+* **[Nombre del Proyecto 2](https://github.com/TU-USUARIO/proyecto-2)** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
+* **[Nombre del Proyecto 3](https://github.com/TU-USUARIO/proyecto-3)** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
 
 ---
 
 ### 📫 Contacto
 
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **LinkedIn:** [Mi perfil](https://www.linkedin.com/in/TU-USUARIO/)
 * **Correo electrónico:** tu-correo@ejemplo.com
 * **Ubicación:** Bogotá, Colombia (disponible para trabajo remoto)
