@@ -55,6 +55,6 @@ Tecnologías: [, MySQL, Git, GitHub]
 
 ### 📫 Contacto
 
-* **LinkedIn:** [Mi perfil](https://www.linkedin.com/in/mu%C3%B1oz-juan-3b98a3384/)
-* **Correo electrónico:** juanmunoz3205@gmail.com
+* **LinkedIn:** [Mi perfil]()
+* **Correo electrónico:** 
 * **Ubicación:** Bogotá, Colombia (disponible para trabajo remoto)
