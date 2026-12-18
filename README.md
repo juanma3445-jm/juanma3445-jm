@@ -1,6 +1,6 @@
 # Hola, soy Juan Manuel 👋
 
-Soy **Ingeniero de Sistemas** con enfoque en **Backend, Full Stack y Bases de Datos**. Me gusta construir soluciones funcionales, aprender continuamente y trabajar en equipo aplicando buenas prácticas de desarrollo y colaboración.
+Soy Ingeniero de Sistemas con enfoque en Backend, Full Stack y Bases de Datos. Me gusta construir soluciones funcionales, aprender continuamente y trabajar en equipo aplicando buenas prácticas de desarrollo y colaboración.
 
 ---
 
@@ -34,7 +34,7 @@ Soy **Ingeniero de Sistemas** con enfoque en **Backend, Full Stack y Bases de Da
 
 ### 🚀 Qué estoy buscando actualmente
 
-* Integrarme a un **equipo de desarrollo** (remoto, híbrido o en empresas/consultoras) donde pueda aportar como **Junior / Trainee** en Backend, Full Stack o Bases de Datos.
+* Integrarme a un equipo de desarrollo (remoto, híbrido o en empresas/consultoras) donde pueda aportar como Junior / Trainee en Backend, Full Stack o Bases de Datos.
 * Participar en proyectos con revisión de código, trabajo colaborativo y aprendizaje continuo.
 
 ---
