@@ -28,9 +28,10 @@ Soy **Ingeniero de Sistemas** con enfoque en **Backend, Full Stack y Bases de Da
 
 Puedes revisar mis repositorios fijados aquí abajo para ver ejemplos de mi código y estructura de proyectos:
 
-* **[Nombre del Proyecto 1](https://github.com/TU-USUARIO/proyecto-1)** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
-* **[Nombre del Proyecto 2](https://github.com/TU-USUARIO/proyecto-2)** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
-* **[Nombre del Proyecto 3](https://github.com/TU-USUARIO/proyecto-3)** — Breve descripción de qué hace, qué tecnologías usa y qué problema resuelve.
+* **[vortexAI](https://github.com/15Santiago/vortexAI)** — Proyecto en equipo. Fui responsable de la **mayor parte del backend y del diseño e implementación de la base de datos**, y colaboré en el desarrollo del frontend. Tecnologías: [React], [MySQL], Git, GitHub.
+
+* **[test-vocacional](https://github.com/Agustin1231/test-vocacional)** — Proyecto en equipo. Desarrollé **todo el backend y la base de datos**, incluyendo [la lógica del test, el almacenamiento de resultados, etc.]. Tecnologías: [Java], [MySQL], Git, GitHub.
+
 
 ---
 
