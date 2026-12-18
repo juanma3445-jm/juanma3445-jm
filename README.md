@@ -1,18 +1,16 @@
-## Hi there 👋
-
-<!--
-**juanma3445-jm/juanma3445-jm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Hola, soy Juan Manuel 👋
 
 Soy Ingeniero de Sistemas con enfoque en Backend, Full Stack y Bases de Datos. Me gusta construir soluciones funcionales, aprender continuamente y trabajar en equipo aplicando buenas prácticas de desarrollo y colaboración.
 
-💻 Stack Tecnológico
+🛠️ Lenguajes y Herramientas
 
-• Lenguajes de programación: Java, Python, JavaScript
-• Desarrollo Web: HTML5, CSS3, JavaScript
-• Bases de Datos: MySQL (diseño relacional, consultas SQL y gestión de datos)
-• Control de versiones y herramientas: Git, GitHub
+
+
+
+
+
+
+
 
 🚀 Qué estoy buscando actualmente
 
@@ -31,4 +29,3 @@ Puedes revisar mis repositorios fijados aquí abajo para ver ejemplos de mi cód
 • LinkedIn: linkedin.com/in/tu-usuario
 • Correo electrónico: tu-correo@ejemplo.com
 • Ubicación: Bogotá, Colombia (disponible para trabajo remoto)
--->
