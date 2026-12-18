@@ -36,6 +36,6 @@ Puedes revisar mis repositorios fijados aquí abajo para ver ejemplos de mi cód
 
 ### 📫 Contacto
 
-* **LinkedIn:** [Mi perfil](https://www.linkedin.com/in/TU-USUARIO/)
-* **Correo electrónico:** tu-correo@ejemplo.com
+* **LinkedIn:** [Mi perfil](https://www.linkedin.com/in/mu%C3%B1oz-juan-3b98a3384/)
+* **Correo electrónico:** juanmunoz3205@gmail.com
 * **Ubicación:** Bogotá, Colombia (disponible para trabajo remoto)
